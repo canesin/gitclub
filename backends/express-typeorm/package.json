@@ -18,7 +18,7 @@
       "reflect-metadata": "^0.1.10",
       "sql.js": "^1.6.1",
       "sqlite3": "^4.0.3",
-      "typeorm": "0.2.32"
+      "typeorm": "0.3.26"
    },
    "scripts": {
       "start": "nodemon src/index.ts",
